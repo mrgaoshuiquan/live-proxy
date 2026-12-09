@@ -16,6 +16,6 @@ export default async function handler(req, res) {
     res.setHeader("cache-control", "s-maxage=300, stale-while-revalidate=86400");
     res.status(200).send(Buffer.from(await r.arrayBuffer()));
   } catch (e) {
-    res.status(502).send("error: " + e.message);
+    res.status(502).send("error: " + e.message + " | " + (e.cause?.code || e.cause?.message || ""));
   }
 }
