@@ -1,13 +1,6 @@
-
 {
   "rewrites": [
-    {
-      "source": "/live.m3u",
-      "destination": "/api/live"
-    },
-    {
-      "source": "/live2.m3u",
-      "destination": "/api/live?index=1"
-    }
+    { "source": "/live.m3u", "destination": "/api/live" },
+    { "source": "/live2.m3u", "destination": "/api/live2" }
   ]
 }
