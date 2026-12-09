@@ -109,7 +109,7 @@ GitHub 远程 JSON
 
 ## 🌐 远程配置
 
-当前项目使用的远程 JSON 地址：
+当前项目使用的远程 JSON 地址：[qist/tvbox](https://github.com/qist/tvbox/)
 
 ```text
 https://raw.githubusercontent.com/qist/tvbox/master/fty.json
