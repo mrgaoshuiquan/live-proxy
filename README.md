@@ -21,6 +21,18 @@
 
 通过读取 GitHub 上的远程 JSON 配置，自动获取指定直播源，并通过自己的域名提供代理访问地址。
 
+---
+
+🌐 **访问地址(1) · CDN 加速**
+```
+https://iptv.gaoops.top/live.m3u
+```
+
+🌐 **访问地址(2) · CDN 加速**
+```
+https://iptv.gaoops.top/live2.m3u
+```
+
 ## ✨ 项目特点
 
 - **远程配置**：从 GitHub 获取 IPTV 直播源配置。
